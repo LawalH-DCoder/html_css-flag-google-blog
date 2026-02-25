@@ -1,0 +1,239 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-family: "Georgia", "Times New Roman", serif;
+  line-height: 1.7;
+  color: #222;
+  background-color: #fff;
+}
+
+body {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 1rem 1.3rem;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  padding: 2rem 0 1rem 0;
+  border-bottom: 1px solid #e6e6e6;
+  margin-bottom: 2rem;
+}
+
+.logo {
+  font-size: 16px;
+}
+.logo span {
+  color: chocolate;
+}
+
+nav {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+nav > a {
+  font-size: 1.8rem;
+  font-weight: bold;
+  text-decoration: none;
+  color: #111;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding-left: 0;
+}
+
+nav li a {
+  text-decoration: none;
+  color: #333;
+  font-size: 0.95rem;
+}
+
+nav li a:hover,
+nav > a:hover {
+  opacity: 0.7;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  font-weight: 600;
+  text-align: left;
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin: 0.8rem 0;
+}
+
+p {
+  margin: 0.7rem 0 1.2rem 0;
+  font-size: 1.05rem;
+}
+
+main {
+  flex: 1;
+}
+section {
+  padding-bottom: 2rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.blog-content {
+  width: 70%;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+time {
+  display: block;
+  font-size: 0.85rem;
+  color: #777;
+}
+
+article a {
+  display: inline-block;
+  text-decoration: none;
+  font-size: 14px;
+  color: #000;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+article a:hover {
+  color: blue;
+}
+
+article a:hover {
+  opacity: 0.7;
+}
+
+article img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+aside {
+  padding: 2rem;
+  background: #fafafa;
+  border-left: 3px solid #000;
+  width: 20rem;
+}
+
+aside h2 {
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+}
+
+aside p {
+  font-size: 13px;
+}
+
+footer {
+  margin-top: 4rem;
+  padding-top: 2rem;
+  border-top: 1px solid #e6e6e6;
+  font-size: 0.9rem;
+  text-align: center;
+  color: #777;
+}
+
+.flag .white {
+  background-color: yellow;
+}
+
+.brazil-flag {
+  margin-top: 2rem;
+  width: 21rem;
+  height: 12rem;
+  background-color: green;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.brazil-flag .blue-ball {
+  position: absolute;
+  width: 8.5rem;
+  height: 8.5rem;
+  background-color: blueviolet;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.brazil-flag .white-ball {
+  position: absolute;
+  width: 8.5rem;
+  height: 1rem;
+  background-color: white;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.brazil-flag .yellow-space {
+  transform: skew(-15deg, -18deg);
+  width: 11rem;
+  height: 11rem;
+  background: yellow;
+  rotate: 45deg;
+}
+
+@media (max-width: 670px) {
+  h1 {
+    margin-bottom: 1rem;
+  }
+  .blog-content {
+    width: 100%;
+  }
+  section {
+    flex-direction: column;
+  }
+  aside {
+    width: 100%;
+  }
+  article a {
+    font-size: 10px;
+  }
+  article h2 {
+    font-size: 14px;
+  }
+
+  article p {
+    font-size: 12px;
+  }
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  nav ul {
+    gap: 0.7rem;
+  }
+
+  footer {
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+  }
+
+  footer p {
+    font-size: 12px;
+  }
+}
