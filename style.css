@@ -220,9 +220,9 @@ footer {
   article p {
     font-size: 12px;
   }
-  h1 {
+  /* h1 {
     font-size: 1.5rem;
-  }
+  } */
 
   nav ul {
     gap: 0.7rem;
